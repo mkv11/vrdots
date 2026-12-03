@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+release/
+
+# Working notes, experiments and assistant instructions stay local.
+docs/
+spikes/
+CLAUDE.md
+.superpowers/

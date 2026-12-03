@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>VRTochki</RootNamespace>
+    <Version>0.1.0</Version>
+    <Product>VR Tochki</Product>
+    <Authors>vilknz</Authors>
+    <Copyright>Copyright (c) 2026 vilknz</Copyright>
+    <Description>Peripheral dots fixed in the real room, against VR motion sickness. SteamVR overlay.</Description>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- OpenVR/openvr_api.cs is Valve's generated file; its warnings are not ours to fix. -->
+    <NoWarn>$(NoWarn);CS8600;CS8601;CS8602;CS8603;CS8604;CS8605;CS8618;CS8625;CS0649;CS0169;SYSLIB0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="OpenVR\openvr_api.dll" Link="openvr_api.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="OpenVR\LICENSE-openvr.txt" Link="LICENSE-openvr.txt" CopyToOutputDirectory="PreserveNewest" />
+    <InternalsVisibleTo Include="VRTochki.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Vortice.Direct3D11" Version="3.8.3" />
+  </ItemGroup>
+
+</Project>
