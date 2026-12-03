@@ -6,6 +6,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <RootNamespace>VRTochki</RootNamespace>
     <Version>0.1.0</Version>
+    <ApplicationIcon>app.ico</ApplicationIcon>
     <Product>VR Tochki</Product>
     <Authors>vilknz</Authors>
     <Copyright>Copyright (c) 2026 vilknz</Copyright>

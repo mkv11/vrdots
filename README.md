@@ -1,4 +1,4 @@
-# VR Tochki (VR Dots)
+# <img src="images/icon.png" width="40" align="top" alt=""> VR Tochki (VR Dots)
 
 Dots around the edge of your view that stay fixed in your real room while you play in VR. A SteamVR overlay for Windows that works on top of any game running through SteamVR.
 

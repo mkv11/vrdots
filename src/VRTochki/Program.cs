@@ -16,6 +16,8 @@ internal static class Program
         var panel = new Panel(store);
         using var picture = new PanelPicture(panel);
         using var form = new MainForm(panel, picture) { Text = Texts.For(store.Current.Language).Title };
+        // The window shows the same icon as the program file.
+        if (Environment.ProcessPath is { } exe && Icon.ExtractAssociatedIcon(exe) is { } icon) form.Icon = icon;
         var hotkeys = new Hotkeys();
         panel.CapturingChanged += waiting => hotkeys.Suspended = waiting;
         var session = new VrSession(store, hotkeys, panel, picture, form.Post, exitWithSteamVr: startedBySteamVr);
